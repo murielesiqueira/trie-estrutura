@@ -46,32 +46,25 @@ prefixo_Q
 
 ## Exemplo
 Entrada (digitada no terminal):
-5
-fogo
-fogao
-foca
-foto
-filme
-3
-fo
-fog
-fi
+4
+casa
+caso
+cadeira
+carro
+2
+cas
+ca
 
 Saída esperada:
-Palavras na trie: 5 | nos: 15
-
-Prefixo "fo":
-  foca
-  fogao
-  fogo
-  foto
-  -> 4 palavra(s)
-Prefixo "fog":
-  fogao
-  fogo
-  -> 2 palavra(s)
-Prefixo "fi":
-  filme
-  -> 1 palavra(s)
-
-Também é possível rodar com `./trie` e digitar a entrada manualmente.
+Palavras inseridas: 4
+Nós na árvore: 14
+Prefixo "cas":
+ casa
+ caso
+ -> 2 palavra(s)
+Prefixo "ca":
+ cadeira
+ carro
+ casa
+ caso
+ -> 4 palavra(s)
