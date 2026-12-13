@@ -18,14 +18,14 @@ struct trie {
 };
 
 static No *no_criar(void) {
-    return calloc(1, sizeof(No));  /* filhos NULL, fim = 0 */
+    return calloc(1, sizeof(No));  /* filhos NULL fim = 0 */
 }
 
 static void no_destruir(No *n) {
     if (!n) return;
     for (int i = 0; i < ALFABETO; i++) no_destruir(n->filho[i]);
     free(n);
-}
+   }
 
 /* Converte letra para índice 0..25; -1 se inválida. */
 static int indice(char c) {
@@ -122,7 +122,7 @@ int trie_listar_prefixo(const Trie *t, const char *prefixo,
 
     char *buf = malloc((size_t)t->maior + 2);
     if (!buf) return -1;
-    /* grava o prefixo (em minúsculas) no início do buffer */
+ 
     int tam = (int)strlen(prefixo);
     for (int i = 0; i < tam; i++)
         buf[i] = (char)('a' + indice(prefixo[i]));
