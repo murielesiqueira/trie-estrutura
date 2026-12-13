@@ -45,26 +45,21 @@ prefixo_Q
 - Palavras inválidas são ignoradas com um aviso; palavras repetidas contam uma só vez.
 
 ## Exemplo
-Entrada (digitada no terminal):
-4
-casa
-caso
-cadeira
-carro
+Entrada (copiar e colar  no terminal):
+3
+sol
+solo
+sal
 2
-cas
-ca
+so
+xyz
 
 Saída esperada:
-Palavras inseridas: 4
-Nós na árvore: 14
-Prefixo "cas":
- casa
- caso
- -> 2 palavra(s)
-Prefixo "ca":
- cadeira
- carro
- casa
- caso
- -> 4 palavra(s)
+Palavras inseridas: 3
+Nós na árvore: 7
+Prefixo "so":
+  sol
+  solo
+  -> 2 palavra(s)
+Prefixo "xyz":
+  -> 0 palavra(s)
