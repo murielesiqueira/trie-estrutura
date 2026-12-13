@@ -46,45 +46,33 @@ prefixo_Q
 
 ## Exemplo
 Entrada (digitada no terminal):
-```
-8
-casa
-cama
-carro
-cachorro
-cacau
-banana
-bola
-bala
-4
-ca
-ba
-x
-carr
-```
+5
+fogo
+fogao
+foca
+foto
+filme
+3
+fo
+fog
+fi
 
 Saída esperada:
-```
-Palavras na trie: 8 | nos: 29
+Palavras na trie: 5 | nos: 15
 
-Prefixo "ca":
-  cacau
-  cachorro
-  cama
-  carro
-  casa
-  -> 5 palavra(s)
-Prefixo "ba":
-  bala
-  banana
+Prefixo "fo":
+  foca
+  fogao
+  fogo
+  foto
+  -> 4 palavra(s)
+Prefixo "fog":
+  fogao
+  fogo
   -> 2 palavra(s)
-Prefixo "x":
-  (nenhuma palavra)
-Prefixo "carr":
-  carro
+Prefixo "fi":
+  filme
   -> 1 palavra(s)
-```
-
 
 
 
