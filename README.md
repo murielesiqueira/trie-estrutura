@@ -74,11 +74,4 @@ Prefixo "fi":
   filme
   -> 1 palavra(s)
 
-
-
-
-
-
-
-
 Também é possível rodar com `./trie` e digitar a entrada manualmente.
