@@ -3,7 +3,7 @@
 Nome = Muriele justino siqueira 
 Matricula = 20230102457
 Algoritmo =  14: Trie (árvore de prefixos)
-Vídeo = 
+Vídeo = https://youtu.be/GdOp68qCAsg
 
 ## O que o programa faz
 Carrega uma lista de palavras numa trie e, para cada prefixo consultado, lista
